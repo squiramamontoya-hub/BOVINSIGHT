@@ -1,0 +1,6 @@
+ID,Fecha,Peso,Edad,Salud,Produccion,Costos,Alertas
+001,2026-05-01,4.0,2,Buena,12.5,300,No
+002,2026-05-01,3.5,3,Regular,10.2,280,Sí
+003,2026-05-01,4.2,4,Buena,13.1,310,No
+004,2026-05-01,3.8,2,Regular,9.8,270,Sí
+005,2026-05-01,4.5,5,Buena,14.0,320,No

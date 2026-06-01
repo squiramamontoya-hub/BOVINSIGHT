@@ -1,0 +1,5 @@
+=== Reporte BovInsight ===
+Promedio de peso: 4.00 kg
+Peso mínimo: 3.50 kg
+Peso máximo: 4.50 kg
+Producción promedio de leche: 11.92 litros
